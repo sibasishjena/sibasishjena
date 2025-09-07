@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there, I'm Sibasish 👋  
+🚀 **Senior Full-Stack Developer** | **6+ years of experience** building scalable, reliable, and user-friendly web applications.  
+💻 Specializing in **TypeScript, Node.js, Express.js, and React** with a strong foundation in clean code, testing, and system design.  
 
-<!--
-**sibasishjena/sibasishjena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me  
+- 🔭 Currently working on **cloud-native apps** with AWS and CDK  
+- ⚡ Strong believer in **TDD** & **Clean Architecture**  
+- 🏆 Experienced in **building APIs, microservices, and front-end apps**  
+- 🔌 Worked on **extensible platforms** that enable custom integrations, developer tooling, and service orchestration  
+- 💡 Interested in **system design, performance optimization, and DevOps automation**  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack  
+- **Languages:** TypeScript, JavaScript, Java  
+- **Frameworks:** Node.js, Express.js, React  
+- **Databases:** PostgreSQL, MongoDB, MySQL  
+- **Cloud & DevOps:** AWS Lambda, SQS, API Gateway, Docker, Jenkins  
+- **Testing:** Jest, Mocha  
+
+---
+
+## 🌱 Beyond Code  
+- 🏍️ Love **bike trips**  
+- 🏏 Enjoy playing **cricket**  
+- 🎮 PlayStation gamer  
+- 🎬 Big **movie buff**
+
+---
+
+⭐️ Feel free to connect with me or check out my repos!
